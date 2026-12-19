@@ -1,5 +1,5 @@
 /* ==========================================================
-   Portfólio · Matheus Abreu
+   Portfólio · Matheus Leme
    Cores: troque as variáveis abaixo para mudar o tema todo.
    ========================================================== */
 :root {
@@ -129,6 +129,102 @@ h3 { font-size: 26px; }
   color: var(--muted);
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 64px;
+  align-items: center;
+}
+.hero-photo { margin: 0; }
+.hero-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: calc(var(--radius) + 10px);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.hero-photo figcaption {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ---------- Sobre ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 56px;
+  align-items: start;
+}
+.about-grid p em, .lead em { color: var(--text); }
+.about-side {
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 6px);
+}
+.side-title {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.about-side .stack { margin-bottom: 24px; }
+.side-text { margin: 0 0 24px; font-size: 15px; }
+.cert-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 15px;
+  color: var(--muted);
+  display: grid;
+  gap: 6px;
+}
+
+/* ---------- Trajetória ---------- */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+}
+.col-title { font-size: 20px; margin-bottom: 24px; }
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 24px;
+  border-left: 2px solid var(--border);
+  display: grid;
+  gap: 28px;
+}
+.timeline li { position: relative; }
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -31px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+.tl-date {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.timeline strong { display: block; font-size: 17px; line-height: 1.35; margin-top: 2px; }
+.tl-org { display: block; color: var(--muted); font-size: 15px; }
+.timeline p { margin: 8px 0 0; font-size: 15px; }
+
+.site-footer a { color: var(--muted); }
+.site-footer a:hover { color: var(--text); }
 
 /* ---------- Seções ---------- */
 .section { padding: 80px 0; }
@@ -261,11 +357,14 @@ h3 { font-size: 26px; }
 @media (max-width: 880px) {
   .project { grid-template-columns: 1fr; gap: 28px; padding: 20px; }
   .project-media { position: static; }
+  .hero-grid, .about-grid, .timeline-grid { grid-template-columns: 1fr; gap: 40px; }
+  .hero-photo { max-width: 220px; order: -1; }
   .hero { padding: 64px 0 48px; }
   .section { padding: 64px 0; }
 }
 @media (max-width: 520px) {
-  .nav { gap: 16px; }
-  .nav a { font-size: 14px; }
+  .nav { gap: 14px; }
+  .nav a { font-size: 13px; }
+  .nav a[href="#trajetoria"] { display: none; }
   h3 { font-size: 22px; }
 }
