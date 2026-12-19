@@ -1,0 +1,271 @@
+/* ==========================================================
+   Portfólio · Matheus Abreu
+   Cores: troque as variáveis abaixo para mudar o tema todo.
+   ========================================================== */
+:root {
+  --bg: #f7f6f2;
+  --bg-alt: #efede6;
+  --surface: #ffffff;
+  --text: #1c2321;
+  --muted: #5b6662;
+  --border: #e2dfd6;
+  --accent: #0f5c4d;
+  --accent-hover: #0b4a3e;
+  --accent-soft: #e3efeb;
+  --radius: 14px;
+  --shadow: 0 1px 2px rgba(16, 24, 22, .04), 0 8px 24px rgba(16, 24, 22, .06);
+  --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111614;
+    --bg-alt: #161d1a;
+    --surface: #1a221f;
+    --text: #e8ece9;
+    --muted: #9aa6a1;
+    --border: #2a3430;
+    --accent: #4fb39b;
+    --accent-hover: #6cc6b0;
+    --accent-soft: #1d322c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { color: var(--accent); }
+
+.container { width: min(1120px, 100% - 48px); margin-inline: auto; }
+.container.narrow { width: min(760px, 100% - 48px); }
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--bg) 85%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+.logo {
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+  letter-spacing: -.01em;
+}
+.nav { display: flex; gap: 28px; }
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+.nav a:hover { color: var(--text); }
+
+/* ---------- Tipografia ---------- */
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+h1, h2, h3 { line-height: 1.2; letter-spacing: -.02em; margin: 0; }
+h1 { font-size: clamp(32px, 5vw, 52px); max-width: 22ch; }
+h2 { font-size: clamp(26px, 3.5vw, 36px); }
+h3 { font-size: 26px; }
+
+/* ---------- Botões ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .15s, border-color .15s, transform .15s;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-hover); }
+@media (prefers-color-scheme: dark) { .btn-primary { color: #0d1412; } }
+.btn-ghost {
+  color: var(--text);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.btn-ghost:hover { border-color: var(--muted); }
+.icon { width: 18px; height: 18px; }
+
+/* ---------- Hero ---------- */
+.hero { padding: 96px 0 72px; }
+.lead {
+  max-width: 60ch;
+  margin: 24px 0 32px;
+  font-size: 19px;
+  color: var(--muted);
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* ---------- Seções ---------- */
+.section { padding: 80px 0; }
+.section-alt { background: var(--bg-alt); }
+.section-head { margin-bottom: 40px; }
+.section p { color: var(--muted); }
+
+/* ---------- Card de projeto ---------- */
+.project {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 48px;
+  align-items: start;
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 6px);
+  box-shadow: var(--shadow);
+}
+.project-media {
+  position: sticky;
+  top: 96px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.project-media img { transition: transform .4s ease; }
+.project-media:hover img { transform: scale(1.02); }
+
+.project-tag {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.project-summary { margin: 16px 0 24px; }
+.project-summary strong { color: var(--text); }
+
+/* Fluxo em "pílulas" */
+.flow {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 4px;
+  padding: 0;
+  margin: 0 0 28px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.flow li {
+  display: flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  white-space: nowrap;
+}
+.flow li:not(:last-child)::after {
+  content: "→";
+  margin-left: 8px;
+  margin-right: -4px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  display: grid;
+  gap: 16px;
+}
+.highlights li {
+  padding-left: 18px;
+  border-left: 3px solid var(--accent-soft);
+  color: var(--muted);
+  font-size: 15.5px;
+}
+.highlights strong { display: block; color: var(--text); font-size: 16px; }
+
+.stack {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.stack li {
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+}
+
+.project-soon {
+  margin-top: 24px;
+  padding: 28px;
+  border: 1.5px dashed var(--border);
+  border-radius: calc(var(--radius) + 6px);
+  text-align: center;
+}
+.project-soon p { margin: 0; color: var(--muted); font-size: 15px; }
+
+/* ---------- Contato ---------- */
+.contact { text-align: center; }
+.contact h2 { margin-bottom: 12px; }
+.contact-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  padding: 32px 0;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+.site-footer p { margin: 0; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 880px) {
+  .project { grid-template-columns: 1fr; gap: 28px; padding: 20px; }
+  .project-media { position: static; }
+  .hero { padding: 64px 0 48px; }
+  .section { padding: 64px 0; }
+}
+@media (max-width: 520px) {
+  .nav { gap: 16px; }
+  .nav a { font-size: 14px; }
+  h3 { font-size: 22px; }
+}

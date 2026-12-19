@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matheus Abreu · Portfólio</title>
+  <meta name="description" content="Portfólio de Matheus Abreu: projetos de IA aplicada, agentes com LLMs e automação.">
+  <meta property="og:title" content="Matheus Abreu · Portfólio">
+  <meta property="og:description" content="Projetos de IA aplicada, agentes com LLMs e automação.">
+  <meta property="og:image" content="images/ai-customer-support.png">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f5c4d'/><text x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='white' text-anchor='middle'>MA</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Matheus Abreu</a>
+      <nav class="nav">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">AI Engineer · Portfólio</p>
+        <h1>Construo sistemas com IA que resolvem problemas reais e sabem a hora de chamar um humano.</h1>
+        <p class="lead">
+          Agentes com LLMs, automação de processos e produtos de dados, do protótipo ao deploy.
+          Abaixo estão os projetos que construí. Cada um tem o código completo e a documentação no GitHub.
+        </p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+          <a href="https://github.com/matheusabreuleme" class="btn btn-ghost" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Projetos</p>
+          <h2>O que eu construí</h2>
+        </div>
+
+        <!-- Projeto 01 -->
+        <article class="project">
+          <a class="project-media" href="https://github.com/matheusabreuleme/ai-customer-support" target="_blank" rel="noopener">
+            <img src="images/ai-customer-support.png" alt="Dashboard de tickets do agente de atendimento Harbor &amp; Pine" loading="lazy">
+          </a>
+
+          <div class="project-body">
+            <p class="project-tag">Projeto 01 · Agente de IA</p>
+            <h3>Harbor &amp; Pine · AI Customer Support</h3>
+            <p class="project-summary">
+              Um agente de atendimento por e-mail que lê a caixa de entrada do Gmail, entende o problema do cliente,
+              consulta uma base de conhecimento e <strong>responde sozinho</strong>, ou <strong>passa o caso para um humano</strong>
+              quando é algo sensível, como reembolso, reclamação ou tentativa de manipular o bot.
+            </p>
+
+            <ol class="flow" aria-label="Fluxo de um e-mail">
+              <li>E-mail chega</li>
+              <li>Filtros de segurança</li>
+              <li>Haiku classifica</li>
+              <li>Sonnet redige</li>
+              <li>Python decide</li>
+              <li>Responde ou escala</li>
+            </ol>
+
+            <ul class="highlights">
+              <li>
+                <strong>“Os modelos propõem, o Python decide.”</strong>
+                Os LLMs classificam e redigem, mas a decisão de responder ou escalar é tomada por regras determinísticas e testáveis.
+              </li>
+              <li>
+                <strong>Dois modelos, dois papéis.</strong>
+                Claude Haiku faz a triagem rápida e barata; Claude Sonnet só entra quando há chance real de resposta automática.
+              </li>
+              <li>
+                <strong>Medido com evals.</strong>
+                18 e-mails de referência, incluindo prompt injection, cliente irritado e e-mail em alemão, validam cada mudança.
+              </li>
+              <li>
+                <strong>Pronto para produção.</strong>
+                Dashboard em React para acompanhar eventos e tickets, banco no Supabase e deploy com Docker.
+              </li>
+            </ul>
+
+            <ul class="stack" aria-label="Tecnologias">
+              <li>Python 3.13</li>
+              <li>FastAPI</li>
+              <li>Pydantic AI</li>
+              <li>Claude</li>
+              <li>Gmail API</li>
+              <li>Supabase</li>
+              <li>React 19</li>
+              <li>Tailwind</li>
+              <li>Docker</li>
+            </ul>
+
+            <div class="project-actions">
+              <a href="https://github.com/matheusabreuleme/ai-customer-support" class="btn btn-primary" target="_blank" rel="noopener">
+                Ver código e documentação
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Próximo projeto: duplique o <article class="project"> acima e troque textos, imagem e links -->
+        <div class="project-soon">
+          <p>Próximo projeto em breve.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section id="sobre" class="section section-alt">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="eyebrow">Sobre</p>
+          <h2>Quem sou eu</h2>
+        </div>
+        <!-- TODO: revise este texto com a sua história, formação e o que você procura -->
+        <p>
+          Sou Matheus Abreu e trabalho com dados e inteligência artificial. Gosto de pegar um problema de negócio
+          concreto, como uma caixa de suporte lotada de perguntas repetidas, e transformá-lo em um sistema que funciona
+          de ponta a ponta: com IA onde ela agrega valor, regras claras onde é preciso confiabilidade e métricas para
+          saber se está dando certo.
+        </p>
+        <p>
+          Neste portfólio reúno projetos em que fiz tudo, da concepção ao deploy: arquitetura, integração com APIs,
+          banco de dados, avaliação dos modelos e interface.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section id="contato" class="section">
+      <div class="container narrow contact">
+        <p class="eyebrow">Contato</p>
+        <h2>Vamos conversar</h2>
+        <p>Quer saber mais sobre algum projeto ou conversar sobre uma oportunidade? Me encontre por aqui:</p>
+        <div class="contact-links">
+          <a href="https://github.com/matheusabreuleme" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+          <!-- Descomente e preencha para adicionar LinkedIn e e-mail:
+          <a href="https://www.linkedin.com/in/SEU-USUARIO" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:SEU-EMAIL" class="btn btn-ghost">E-mail</a>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Matheus Abreu · Feito com HTML e CSS, hospedado no GitHub Pages.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
