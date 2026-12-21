@@ -3,276 +3,423 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Matheus Leme · Portfólio</title>
-  <meta name="description" content="Matheus Leme: Inteligência de Mercado na indústria. Transformo dados em decisão estratégica com Python, SQL, Power BI e IA.">
-  <meta property="og:title" content="Matheus Leme · Portfólio">
-  <meta property="og:description" content="Inteligência de Mercado na indústria. Transformo dados em decisão estratégica com Python, SQL, Power BI e IA.">
+  <title data-i18n="meta.title">Matheus Leme · Machine Learning, Ciência de Dados e IA</title>
+  <meta name="description" data-i18n-attr="content:meta.desc" content="Matheus Leme: Machine Learning, Ciência de Dados e Engenharia de IA. Construo modelos de ML e agentes com LLMs, do dado bruto à produção, com Python, SQL e Claude.">
+  <meta property="og:title" content="Matheus Leme · Machine Learning, Data Science & AI">
+  <meta property="og:description" data-i18n-attr="content:meta.desc" content="Matheus Leme: Machine Learning, Ciência de Dados e Engenharia de IA. Construo modelos de ML e agentes com LLMs, do dado bruto à produção, com Python, SQL e Claude.">
   <meta property="og:image" content="https://matheusabreuleme.github.io/images/foto.jpg">
+  <meta name="theme-color" content="#0f5c4d">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f5c4d'/><text x='16' y='22' font-family='Arial' font-size='15' font-weight='700' fill='white' text-anchor='middle'>ML</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <!-- Arma as animações de entrada antes da primeira pintura; sem JS, tudo aparece normalmente. -->
+  <script>if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))document.documentElement.classList.add('js-reveal');</script>
 </head>
 <body>
 
+  <!-- ============ HEADER ============ -->
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="logo">Matheus Leme</a>
-      <nav class="nav">
-        <a href="#projetos">Projetos</a>
-        <a href="#sobre">Sobre</a>
-        <a href="#trajetoria">Trajetória</a>
-        <a href="#contato">Contato</a>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Matheus Leme">
+        <span class="brand-mark" aria-hidden="true">ML</span>
+        <span class="brand-lockup">
+          <span class="brand-name">Matheus Leme</span>
+          <span class="brand-kicker" data-i18n="brand.kicker">Machine Learning · IA</span>
+        </span>
+      </a>
+
+      <nav class="nav" data-i18n-attr="aria-label:nav.label" aria-label="Navegação principal">
+        <a class="nav-link" href="#stack">Tech Stack</a>
+        <a class="nav-link" href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a class="nav-link" href="#sobre" data-i18n="nav.about">Sobre</a>
+        <span class="nav-div" aria-hidden="true"></span>
+        <a class="nav-ext" href="https://github.com/matheusabreuleme" target="_blank" rel="noopener">GitHub <span class="ext-arrow" aria-hidden="true">↗</span></a>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="pt" aria-pressed="true" title="Português">PT</button>
+          <button type="button" data-lang="en" aria-pressed="false" title="English">EN</button>
+        </div>
       </nav>
     </div>
+    <div class="header-strip"></div>
   </header>
 
-  <main>
-    <!-- ============ HERO ============ -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-text">
-          <p class="eyebrow">Inteligência de Mercado · Dados · IA</p>
-          <h1>Transformo dados em decisão estratégica.</h1>
-          <p class="lead">
-            Sou Matheus Leme, engenheiro químico de formação e analista de Business Intelligence na indústria.
-            Uso Python, SQL, Power BI e, agora, agentes de IA para responder à pergunta que todo executivo faz:
-            <em>“e daí?”</em>
-          </p>
-          <div class="hero-actions">
-            <a href="#projetos" class="btn btn-primary">Ver projetos</a>
-            <a href="https://www.linkedin.com/in/matheusabreuleme/" class="btn btn-ghost" target="_blank" rel="noopener">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-              LinkedIn
-            </a>
-            <a href="https://github.com/matheusabreuleme" class="btn btn-ghost" target="_blank" rel="noopener">
-              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-              GitHub
-            </a>
+  <main id="top">
+    <!-- ============ APRESENTAÇÃO ============ -->
+    <section class="hero grid-bg">
+      <div class="wrap hero-grid">
+        <div>
+          <img class="hero-avatar" src="images/foto.jpg" alt="Foto de Matheus Leme" data-i18n-attr="alt:hero.alt" width="88" height="88">
+          <div class="status-chip">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.chip">ML · Data Science · IA</span>
           </div>
-        </div>
+          <h1 class="hero-h1">Matheus<br>Leme</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Construo modelos de machine learning e sistemas com LLMs que resolvem problemas reais:
+            da extração e preparação dos dados à avaliação e ao deploy. Engenheiro químico de formação,
+            pós-graduado em Ciência de Dados e Big Data, trabalho com <em>Python, SQL e Claude</em>.
+          </p>
 
-        <figure class="hero-photo">
-          <img src="images/foto.jpg" alt="Foto de Matheus Leme" width="400" height="400">
-          <figcaption>São José dos Campos, SP</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ============ PROJETOS ============ -->
-    <section id="projetos" class="section">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Projetos</p>
-          <h2>O que eu construí</h2>
-        </div>
-
-        <!-- Projeto 01 -->
-        <article class="project">
-          <a class="project-media" href="https://github.com/matheusabreuleme/ai-customer-support" target="_blank" rel="noopener">
-            <img src="images/ai-customer-support.png" alt="Dashboard de tickets do agente de atendimento Harbor &amp; Pine" loading="lazy">
-          </a>
-
-          <div class="project-body">
-            <p class="project-tag">Projeto 01 · Agente de IA</p>
-            <h3>Harbor &amp; Pine · AI Customer Support</h3>
-            <p class="project-summary">
-              Um agente de atendimento por e-mail que lê a caixa de entrada do Gmail, entende o problema do cliente,
-              consulta uma base de conhecimento e <strong>responde sozinho</strong>, ou <strong>passa o caso para um humano</strong>
-              quando é algo sensível, como reembolso, reclamação ou tentativa de manipular o bot.
-            </p>
-
-            <ol class="flow" aria-label="Fluxo de um e-mail">
-              <li>E-mail chega</li>
-              <li>Filtros de segurança</li>
-              <li>Haiku classifica</li>
-              <li>Sonnet redige</li>
-              <li>Python decide</li>
-              <li>Responde ou escala</li>
-            </ol>
-
-            <ul class="highlights">
-              <li>
-                <strong>“Os modelos propõem, o Python decide.”</strong>
-                Os LLMs classificam e redigem, mas a decisão de responder ou escalar é tomada por regras determinísticas e testáveis.
-              </li>
-              <li>
-                <strong>Dois modelos, dois papéis.</strong>
-                Claude Haiku faz a triagem rápida e barata; Claude Sonnet só entra quando há chance real de resposta automática.
-              </li>
-              <li>
-                <strong>Medido com evals.</strong>
-                18 e-mails de referência, incluindo prompt injection, cliente irritado e e-mail em alemão, validam cada mudança.
-              </li>
-              <li>
-                <strong>Pronto para produção.</strong>
-                Dashboard em React para acompanhar eventos e tickets, banco no Supabase e deploy com Docker.
-              </li>
-            </ul>
-
-            <ul class="stack" aria-label="Tecnologias">
-              <li>Python 3.13</li>
-              <li>FastAPI</li>
-              <li>Pydantic AI</li>
-              <li>Claude</li>
-              <li>Gmail API</li>
-              <li>Supabase</li>
-              <li>React 19</li>
-              <li>Tailwind</li>
-              <li>Docker</li>
-            </ul>
-
-            <div class="project-actions">
-              <a href="https://github.com/matheusabreuleme/ai-customer-support" class="btn btn-primary" target="_blank" rel="noopener">
-                Ver código e documentação
-                <span aria-hidden="true">→</span>
-              </a>
+          <div class="stats">
+            <div>
+              <div class="stat-num">4+</div>
+              <div class="stat-lbl" data-i18n="hero.stat1">anos com dados e modelos em empresas</div>
+            </div>
+            <div>
+              <div class="stat-num" data-i18n="hero.stat2n">ML</div>
+              <div class="stat-lbl" data-i18n="hero.stat2">previsão de vendas e classificação de clientes</div>
+            </div>
+            <div>
+              <div class="stat-num" data-i18n="hero.stat3n">LLMs</div>
+              <div class="stat-lbl" data-i18n="hero.stat3">agentes com Claude, medidos com evals</div>
             </div>
           </div>
+
+          <div class="btn-row">
+            <a class="btn btn--grad btn--lg" href="#projetos" data-i18n="hero.cta">Ver projetos</a>
+            <a class="btn btn--ghost btn--lg" href="https://www.linkedin.com/in/matheusabreuleme/" target="_blank" rel="noopener">LinkedIn <span class="ext-arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <!-- Diagrama: o caminho de um e-mail no projeto em destaque -->
+        <div class="diagram" data-reveal role="img" data-i18n-attr="aria-label:dia.aria" aria-label="Diagrama do agente de atendimento: o e-mail chega, passa por filtros de segurança, é classificado pelo Haiku, redigido pelo Sonnet e o Python decide entre responder ou escalar para um humano.">
+          <div class="diagram-head">
+            <span class="diagram-head-label" data-i18n="dia.head">agente de atendimento · arquitetura</span>
+            <span class="diagram-head-live"><span class="live-dot"></span>pipeline</span>
+          </div>
+
+          <div class="node">
+            <div class="node-eyebrow" data-i18n="dia.n1e">entrada</div>
+            <div class="node-title" data-i18n="dia.n1">E-mail do cliente → Gmail API</div>
+          </div>
+          <div class="trunk"><span class="packet"></span></div>
+          <div class="node">
+            <div class="node-eyebrow" data-i18n="dia.n2e">segurança</div>
+            <div class="node-title" data-i18n="dia.n2">Filtros contra spam e prompt injection</div>
+          </div>
+          <div class="trunk"><span class="packet" style="animation-delay:.4s"></span></div>
+
+          <div class="model-row">
+            <div class="model-node"><b data-i18n="dia.m1">Classifica</b><span>Claude Haiku</span></div>
+            <span class="model-arrow" aria-hidden="true">→</span>
+            <div class="model-node"><b data-i18n="dia.m2">Redige</b><span>Claude Sonnet</span></div>
+          </div>
+
+          <div class="trunk"><span class="packet" style="animation-delay:.8s"></span></div>
+          <div class="node node--decide">
+            <div class="node-eyebrow" data-i18n="dia.n3e">regras determinísticas</div>
+            <div class="node-title" data-i18n="dia.n3">Python decide</div>
+          </div>
+
+          <div class="fan" aria-hidden="true">
+            <i class="fan-stem"></i><i class="fan-bar"></i><i class="fan-leg fan-leg--l"></i><i class="fan-leg fan-leg--r"></i>
+          </div>
+          <div class="out-row">
+            <div class="node node--final">
+              <div class="node-eyebrow" data-i18n="dia.o1e">caso simples</div>
+              <div class="node-title" data-i18n="dia.o1">Responde sozinho</div>
+            </div>
+            <div class="node node--human">
+              <div class="node-eyebrow" data-i18n="dia.o2e">caso sensível</div>
+              <div class="node-title" data-i18n="dia.o2">Escala para humano</div>
+            </div>
+          </div>
+          <p class="diagram-caption" data-i18n="dia.caption">Os modelos propõem, o Python decide. O caminho de cada e-mail no projeto em destaque abaixo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 · TECH STACK ============ -->
+    <section id="stack" class="section">
+      <div class="wrap">
+        <div class="sechead sechead--center" data-reveal>
+          <div class="kicker">01 — Tech Stack</div>
+          <h2 data-i18n="stack.title">Com o que eu construo</h2>
+          <p data-i18n="stack.sub">Do dado bruto ao modelo avaliado e em produção.</p>
+        </div>
+
+        <ul class="tech-grid" role="list">
+          <li class="tech-tile" data-reveal style="--i:0">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+            <span class="tech-name">Python</span>
+            <span class="tech-sub">pandas · scikit-learn · Pydantic</span>
+          </li>
+          <li class="tech-tile" data-reveal style="--i:1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.7 7.1l3.6 3.8M6.7 16.9l3.6-3.8M13.7 10.9l3.6-3.8M13.7 13.1l3.6 3.8"/></svg>
+            <span class="tech-name">Machine Learning</span>
+            <span class="tech-sub" data-i18n="stack.ml">Regressão · Classificação · Clustering</span>
+          </li>
+          <li class="tech-tile" data-reveal style="--i:2">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/><path d="M2 13v3"/><path d="M22 13v3"/></svg>
+            <span class="tech-name" data-i18n="stack.llm">LLMs &amp; Agentes</span>
+            <span class="tech-sub">Claude · Pydantic AI · Prompting</span>
+          </li>
+          <li class="tech-tile" data-reveal style="--i:3">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 9-9"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <span class="tech-name" data-i18n="stack.eval">Avaliação &amp; Evals</span>
+            <span class="tech-sub" data-i18n="stack.evalsub">Evals de LLM · Métricas · Testes</span>
+          </li>
+          <li class="tech-tile" data-reveal style="--i:4">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/></svg>
+            <span class="tech-name">Forecasting</span>
+            <span class="tech-sub" data-i18n="stack.fc">Previsão de vendas · Séries temporais</span>
+          </li>
+          <li class="tech-tile" data-reveal style="--i:5">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+            <span class="tech-name" data-i18n="stack.data">Dados &amp; SQL</span>
+            <span class="tech-sub">SQL · ETL · Supabase</span>
+          </li>
+          <li class="tech-tile" data-reveal style="--i:6">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h13"/><path d="M14 4l3 3-3 3"/><path d="M20 17H7"/><path d="M10 14l-3 3 3 3"/></svg>
+            <span class="tech-name">APIs &amp; Back-end</span>
+            <span class="tech-sub">FastAPI · REST · Web scraping</span>
+          </li>
+          <li class="tech-tile" data-reveal style="--i:7">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5"/><path d="M12 12v10"/></svg>
+            <span class="tech-name">MLOps &amp; Deploy</span>
+            <span class="tech-sub">Docker · Git · GitHub</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 02 · PROJETOS ============ -->
+    <section id="projetos" class="section section--work">
+      <div class="wrap">
+        <div class="sechead sechead--rule" data-reveal>
+          <div>
+            <div class="kicker" data-i18n="work.kicker">02 — Projetos</div>
+            <h2 data-i18n="work.title">O que eu construí</h2>
+          </div>
+          <p data-i18n="work.sub">Projetos de machine learning e IA aplicada, com foco no que faz um modelo funcionar fora do notebook: dados bem tratados, avaliação rigorosa e decisões auditáveis.</p>
+        </div>
+
+        <!-- Projeto em destaque -->
+        <article class="featured" data-reveal>
+          <div>
+            <span class="featured-badge"><span class="badge-dot"></span><span data-i18n="p1.badge">Destaque · código aberto</span></span>
+            <p class="row-cat" data-i18n="p1.cat">AI Engineering · Agente com LLMs</p>
+            <h3>Harbor &amp; Pine · AI Customer Support</h3>
+            <p data-i18n="p1.desc">
+              Um agente com LLMs que lê a caixa de entrada do Gmail, classifica cada pedido, consulta uma base de conhecimento
+              e redige a resposta. Ele <strong>responde sozinho</strong> ou <strong>passa o caso para um humano</strong> quando é
+              algo sensível, como reembolso, reclamação ou tentativa de prompt injection.
+            </p>
+            <div class="pill-row">
+              <span class="pill pill--lg">LLMs</span>
+              <span class="pill pill--lg">Claude</span>
+              <span class="pill pill--lg">Pydantic AI</span>
+              <span class="pill pill--lg">Evals</span>
+              <span class="pill pill--lg">Python 3.13</span>
+              <span class="pill pill--lg">FastAPI</span>
+              <span class="pill pill--lg">Supabase</span>
+              <span class="pill pill--lg">Docker</span>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn--grad" href="https://github.com/matheusabreuleme/ai-customer-support" target="_blank" rel="noopener" data-i18n="p1.cta">Ver código e documentação ↗</a>
+            </div>
+          </div>
+
+          <a class="browser" href="https://github.com/matheusabreuleme/ai-customer-support" target="_blank" rel="noopener">
+            <div class="browser-bar" aria-hidden="true">
+              <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+              <span class="browser-url">github.com/matheusabreuleme/ai-customer-support</span>
+            </div>
+            <div class="browser-body">
+              <img src="images/ai-customer-support.png" alt="Dashboard de tickets do agente de atendimento Harbor &amp; Pine" data-i18n-attr="alt:p1.alt" loading="lazy" width="1309" height="881">
+            </div>
+          </a>
         </article>
 
-        <!-- Próximo projeto: duplique o <article class="project"> acima e troque textos, imagem e links -->
-        <div class="project-soon">
-          <p>Próximo projeto em breve.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SOBRE ============ -->
-    <section id="sobre" class="section section-alt">
-      <div class="container about-grid">
-        <div>
-          <div class="section-head">
-            <p class="eyebrow">Sobre</p>
-            <h2>Do processo químico ao dado de mercado</h2>
-          </div>
-          <p>
-            Comecei na engenharia química, no meio de processos e variáveis. Hoje faço praticamente a mesma coisa,
-            só que com dados de mercado: encontro o sinal no meio do ruído e transformo isso em algo sobre o qual
-            a liderança consegue agir.
-          </p>
-          <p>
-            Trabalho com Inteligência de Mercado na indústria, juntando análise competitiva, monitoramento de mercado
-            e pensamento estratégico para chegar ao que realmente importa: a decisão de negócio. Python, SQL e Power BI
-            fazem parte do trabalho, mas as ferramentas nunca foram o ponto. O ponto é responder ao <em>“e daí?”</em>.
-          </p>
-          <p>
-            Este portfólio reúne projetos em que levo essa mesma lógica para a inteligência artificial: sistemas que
-            automatizam o trabalho repetitivo, mas deixam as decisões importantes com regras claras e com pessoas.
-          </p>
-        </div>
-
-        <aside class="about-side">
-          <h3 class="side-title">Competências</h3>
-          <ul class="stack">
-            <li>Python</li>
-            <li>SQL</li>
-            <li>Power BI</li>
-            <li>R</li>
-            <li>ETL</li>
-            <li>SAP</li>
-            <li>Web scraping e APIs</li>
-            <li>Machine Learning</li>
-            <li>Previsão de vendas</li>
-            <li>LLMs e agentes de IA</li>
-          </ul>
-
-          <h3 class="side-title">Idiomas</h3>
-          <p class="side-text">Português (nativo) · Inglês (profissional completo)</p>
-
-          <h3 class="side-title">Certificações</h3>
-          <ul class="cert-list">
-            <li>Machine Learning with Python · Level 1</li>
-            <li>Python Scikit-Learn: Regressão, Classificação e Clustering</li>
-            <li>SQL para Análise de Dados</li>
-            <li>Visão Computacional com OpenCV</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ============ TRAJETÓRIA ============ -->
-    <section id="trajetoria" class="section">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Trajetória</p>
-          <h2>Experiência e formação</h2>
-        </div>
-
-        <div class="timeline-grid">
+        <!-- Decisões de projeto (grade com linhas finas) -->
+        <div class="grid-four" data-reveal>
           <div>
-            <h3 class="col-title">Experiência</h3>
+            <span class="micro">01</span>
+            <h4 data-i18n="p1.h1t">Guardrails determinísticos</h4>
+            <p data-i18n="p1.h1">“Os modelos propõem, o Python decide.” Os LLMs classificam e redigem, mas responder ou escalar é decidido por regras testáveis.</p>
+          </div>
+          <div>
+            <span class="micro">02</span>
+            <h4 data-i18n="p1.h2t">Roteamento de modelos por custo</h4>
+            <p data-i18n="p1.h2">Claude Haiku faz a triagem rápida e barata; Claude Sonnet só entra quando há chance real de resposta automática.</p>
+          </div>
+          <div>
+            <span class="micro">03</span>
+            <h4 data-i18n="p1.h3t">Avaliação com evals</h4>
+            <p data-i18n="p1.h3">18 casos de referência, incluindo prompt injection, cliente irritado e e-mail em alemão, validam cada mudança no prompt ou no código.</p>
+          </div>
+          <div>
+            <span class="micro">04</span>
+            <h4 data-i18n="p1.h4t">Engenharia de produção</h4>
+            <p data-i18n="p1.h4">API em FastAPI, saídas tipadas com Pydantic AI, banco no Supabase, dashboard em React e deploy com Docker.</p>
+          </div>
+        </div>
+
+        <!-- Lista de projetos. Para adicionar um projeto, copie o modelo abaixo para dentro de <div class="rows">,
+             troque textos e links, e crie as chaves em inglês no main.js (ex.: "p2.cat", "p2.desc").
+
+          <a class="row-link" href="https://github.com/matheusabreuleme/NOME-DO-REPO" target="_blank" rel="noopener" data-reveal>
+            <span class="row-index">02</span>
+            <span>
+              <span class="row-cat" data-i18n="p2.cat">Categoria</span>
+              <span class="row-title">Nome do projeto</span>
+              <span class="pill-row"><span class="pill">Python</span><span class="pill">SQL</span></span>
+            </span>
+            <span class="row-desc" data-i18n="p2.desc">Uma ou duas frases sobre o problema e o resultado.</span>
+            <span class="row-metrics">
+              <span><b>+15%</b><span data-i18n="p2.m1">o que esse número significa</span></span>
+            </span>
+          </a>
+        -->
+        <div class="rows">
+          <div class="row-link row-link--soon" data-reveal>
+            <span class="row-index">02</span>
+            <span>
+              <span class="row-cat" data-i18n="soon.cat">Em construção</span>
+              <span class="row-title" data-i18n="soon.title">Próximo projeto em breve</span>
+            </span>
+            <span class="row-desc" data-i18n="soon.desc">Novos projetos de machine learning e IA a caminho. Acompanhe pelo GitHub.</span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 · SOBRE MIM ============ -->
+    <section id="sobre" class="banded">
+      <div class="wrap about-grid">
+        <div class="photo-col" data-reveal>
+          <img src="images/foto.jpg" alt="Foto de Matheus Leme" data-i18n-attr="alt:hero.alt" width="400" height="400" loading="lazy">
+          <p class="photo-caption">São José dos Campos, SP · Brasil</p>
+          <div class="socials">
+            <a class="social" href="https://www.linkedin.com/in/matheusabreuleme/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a class="social" href="https://github.com/matheusabreuleme" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-body" data-reveal>
+          <div class="kicker" data-i18n="about.kicker">03 — Sobre mim</div>
+          <p class="pull-quote" data-i18n="about.quote">
+            Comecei na engenharia química, modelando processos e variáveis. Hoje aplico o mesmo raciocínio com machine learning:
+            encontrar o sinal no meio do ruído e transformá-lo em um modelo que as pessoas conseguem usar para decidir.
+          </p>
+          <p data-i18n="about.p1">
+            Na indústria, construo modelos de previsão de vendas e de classificação de clientes, sobre pipelines de ETL que
+            puxam dados do SAP, de web scraping e de APIs. Antes, usei machine learning para gerar insights em grandes projetos
+            de engenharia. Em projetos pessoais, construo sistemas com LLMs, como o agente acima, sempre com evals e regras claras.
+          </p>
+          <p data-i18n="about.p2">
+            Meu foco hoje é <em>Machine Learning Engineering, Ciência de Dados e Engenharia de IA</em>: levar modelos do notebook
+            para a produção, com qualidade medida. Falo português (nativo) e inglês (profissional completo).
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--grad" href="https://www.linkedin.com/in/matheusabreuleme/" target="_blank" rel="noopener" data-i18n="about.cta">Vamos conversar no LinkedIn ↗</a>
+            <a class="btn btn--ghost" href="https://github.com/matheusabreuleme" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trajetória -->
+      <div class="wrap path-wrap">
+        <div class="path-grid">
+          <div class="path-card" data-reveal>
+            <div class="micro" data-i18n="path.exp">Experiência</div>
             <ol class="timeline">
               <li>
-                <span class="tl-date">fev 2025 – atual</span>
+                <span class="tl-date" data-i18n="path.e1d">fev 2025 – atual</span>
                 <strong>Business Intelligence Analyst</strong>
                 <span class="tl-org">AGC Vidros do Brasil</span>
-                <p>ETL a partir de SAP, web scraping e APIs. BI para os mercados nacional e internacional, previsão de vendas e classificação de clientes.</p>
+                <p data-i18n="path.e1">Modelos de previsão de vendas e classificação de clientes para os mercados nacional e internacional. Pipelines de ETL a partir do SAP, web scraping e APIs.</p>
               </li>
               <li>
-                <span class="tl-date">jul 2023 – fev 2025</span>
+                <span class="tl-date" data-i18n="path.e2d">jul 2023 – fev 2025</span>
                 <strong>Data Analyst</strong>
                 <span class="tl-org">WSP</span>
-                <p>ETL com Python, SQL e EQuIS em grandes projetos de engenharia. Dashboards em Power BI e insights gerados com Machine Learning.</p>
+                <p data-i18n="path.e2">Machine learning para gerar insights em grandes projetos de engenharia. ETL com Python, SQL e EQuIS e visualização em Power BI.</p>
               </li>
               <li>
-                <span class="tl-date">jun 2022 – jun 2023</span>
+                <span class="tl-date" data-i18n="path.e3d">jun 2022 – jun 2023</span>
                 <strong>Validation Analyst</strong>
-                <span class="tl-org">MSD Saúde Animal</span>
-                <p>Análise de dados para resolver problemas da produção farmacêutica: validação de métodos analíticos, validação de processos e transferência de tecnologia.</p>
+                <span class="tl-org" data-i18n="path.e3o">MSD Saúde Animal</span>
+                <p data-i18n="path.e3">Análise estatística de dados da produção farmacêutica: validação de métodos analíticos, validação de processos e transferência de tecnologia.</p>
               </li>
             </ol>
           </div>
 
-          <div>
-            <h3 class="col-title">Formação</h3>
+          <div class="path-card" data-reveal>
+            <div class="micro" data-i18n="path.edu">Formação</div>
             <ol class="timeline">
               <li>
                 <span class="tl-date">2024 – 2025</span>
-                <strong>Pós-graduação em Ciência de Dados e Big Data</strong>
+                <strong data-i18n="path.d1">Pós-graduação em Ciência de Dados e Big Data</strong>
                 <span class="tl-org">PUC Minas</span>
               </li>
               <li>
                 <span class="tl-date">2023 – 2024</span>
-                <strong>Formação em Dados</strong>
+                <strong data-i18n="path.d2">Formação em Dados</strong>
                 <span class="tl-org">Escola DNC</span>
               </li>
               <li>
                 <span class="tl-date">2016 – 2023</span>
-                <strong>Bacharelado em Engenharia Química</strong>
-                <span class="tl-org">Universidade Federal de Itajubá (UNIFEI)</span>
-                <p>Com intercâmbio na Faculdade de Engenharia da Universidade do Porto (2020).</p>
+                <strong data-i18n="path.d3">Bacharelado em Engenharia Química</strong>
+                <span class="tl-org" data-i18n="path.d3o">Universidade Federal de Itajubá (UNIFEI)</span>
+                <p data-i18n="path.d3x">Com intercâmbio na Faculdade de Engenharia da Universidade do Porto (2020).</p>
               </li>
             </ol>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- ============ CONTATO ============ -->
-    <section id="contato" class="section section-alt">
-      <div class="container narrow contact">
-        <p class="eyebrow">Contato</p>
-        <h2>Vamos conversar</h2>
-        <p>
-          Se você trabalha com dados na indústria, ou quer levar a sua análise do relatório para a sala onde as decisões
-          são tomadas, me chama.
-        </p>
-        <div class="contact-links">
-          <a href="https://www.linkedin.com/in/matheusabreuleme/" class="btn btn-primary" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/matheusabreuleme" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+            <div class="micro micro--gap" data-i18n="path.certs">Certificações</div>
+            <div class="pill-row">
+              <span class="chip-tool">Machine Learning with Python · Level 1</span>
+              <span class="chip-tool" data-i18n="path.c2">Scikit-Learn: Regressão, Classificação e Clustering</span>
+              <span class="chip-tool" data-i18n="path.c3">SQL para Análise de Dados</span>
+              <span class="chip-tool" data-i18n="path.c4">Visão Computacional com OpenCV</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>
-        © 2026 Matheus Leme ·
-        <a href="https://www.linkedin.com/in/matheusabreuleme/" target="_blank" rel="noopener">LinkedIn</a> ·
-        <a href="https://github.com/matheusabreuleme" target="_blank" rel="noopener">GitHub</a>
-      </p>
+  <!-- ============ FOOTER / CONTATO ============ -->
+  <footer class="site-footer" id="contato">
+    <div class="wrap footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">ML</span>
+          <span>Matheus Leme</span>
+        </div>
+        <p data-i18n="foot.blurb">Machine learning, ciência de dados e IA aplicada. Se você está montando um time de ML, dados ou IA, vamos conversar.</p>
+      </div>
+      <div class="footer-col">
+        <div class="micro" data-i18n="foot.pages">Nesta página</div>
+        <div class="footer-links">
+          <a href="#stack">Tech Stack</a>
+          <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+          <a href="#sobre" data-i18n="nav.about">Sobre</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="micro" data-i18n="foot.else">Em outros lugares</div>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/matheusabreuleme/" target="_blank" rel="noopener">LinkedIn <span class="ext-arrow">↗</span></a>
+          <a href="https://github.com/matheusabreuleme" target="_blank" rel="noopener">GitHub <span class="ext-arrow">↗</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="footer-bottom">
+        <span>© 2026 Matheus Leme</span>
+        <span data-i18n="foot.made">Feito à mão com HTML, CSS e JavaScript · GitHub Pages</span>
+      </div>
     </div>
   </footer>
 
+  <script src="main.js"></script>
 </body>
 </html>
